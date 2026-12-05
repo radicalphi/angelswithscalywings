@@ -13,7 +13,7 @@
               </p>
             </div>
             <div class="icons">
-              {{range .Site.Data.socialLinks.items}}
+              {{range hugo.Data.socialLinks.items}}
                 {{ if ne .name "gamepedia" }}
                   <a href="{{ .link }}" target="_blank" title="{{ .name }}">
                     <span class="fa-stack fa-lg">

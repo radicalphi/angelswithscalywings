@@ -18,9 +18,14 @@
   },
   "homepage": "https://github.com/mrl112/angelswithscalywings#readme",
   "dependencies": {
+    "@tinacms/auth": "^1.1.5",
     "@tinacms/cli": "^4.0.5",
+    "next-tinacms-cloudinary": "^27.0.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tinacms": "^1.6.7"
+    "tinacms": "^3.15.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
   }
 }

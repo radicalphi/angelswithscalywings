@@ -1,14 +1,15 @@
-<ul class="language-selector-container">
-    {{ range .Site.Languages }}
-    {{ if eq . $.Site.Language }}
-    <li class="language-select-wrapper">
-        <span id="language-select">{{ .LanguageName }} <i class="fa fa-caret-down"></i></span>
-      {{ end }}
-      {{ end }}
-      <ul id="dropdown-menu">
-        {{ range $.Translations }}
-        <li><a title="{{ .Language.LanguageName }}" href="{{ .Permalink }}">{{ .Language.LanguageName }}</a></li>
-      </ul>
-        {{ end }}
+{{ with .Rotate "language" }}
+<nav class="language-switcher">
+  <ul>
+    {{ range . }} {{ if eq .Site.Language $.Site.Language }}
+    <li class="active">
+      <a aria-current="page" href="{{ .Permalink }}"
+        >{{ .Site.Language.LanguageName }}</a
+      >
     </li>
+    {{ else }}
+    <li><a href="{{ .Permalink }}">{{ .Site.Language.LanguageName }}</a></li>
+    {{ end }} {{ end }}
   </ul>
+</nav>
+{{ end }}
